@@ -7,7 +7,7 @@
   var APP_NAME = 'Mini App';
   // The Telegram bot, e.g. '@your_bot' or 'https://t.me/your_bot'.
   // While this is empty, the "Open in Telegram" buttons scroll to "How to start".
-  var BOT_LINK = '';
+  var BOT_LINK = '@OptomAgentBot';
   // -------------------------------------------------------------------------
 
   var LANGS = ['uz', 'ru', 'tg'];
