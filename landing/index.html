@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mini App</title>
+  <meta name="description" content="">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mini App">
+  <meta property="og:description" content="">
+  <meta name="theme-color" content="#1c8adb">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i="skip"></a>
+
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="#top" aria-label="Mini App">
+        <img src="favicon.svg" width="28" height="28" alt="">
+        <span class="js-name">Mini App</span>
+      </a>
+      <nav class="nav-links" aria-label="Menu">
+        <a href="#features" data-i="navFeatures"></a>
+        <a href="#start" data-i="navStart"></a>
+        <a href="#faq" data-i="navFaq"></a>
+      </nav>
+      <div class="langs" role="group" aria-label="Language">
+        <button type="button" data-lang="uz" lang="uz">Oʻz</button>
+        <button type="button" data-lang="ru" lang="ru">Рус</button>
+        <button type="button" data-lang="tg" lang="tg">Тоҷ</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-in">
+        <div class="hero-text">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-i="eyebrow"></span></p>
+          <h1 data-i="heroTitle"></h1>
+          <p class="lead" data-i="heroLead"></p>
+          <div class="ctas">
+            <a class="btn btn-main js-open" href="#start">
+              <svg class="tg-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.4 4.3 2.9 11.5c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.7c.3-1.3-.5-1.9-1.5-1.5ZM9.3 14.4l9-5.7c.4-.3.8-.1.5.2l-7.6 6.9-.3 3.2-1.6-4.6Z"/></svg>
+              <span data-i="ctaOpen"></span>
+            </a>
+            <a class="btn btn-ghost" href="#start" data-i="ctaHow"></a>
+          </div>
+          <p class="for" data-i="heroFor"></p>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="phone">
+            <div class="notch"></div>
+            <div class="screen">
+              <div class="m-top"><span class="m-dot"></span><span class="m-bar w40"></span><span class="m-pill">UZ</span></div>
+              <div class="m-search" data-i="mSearch"></div>
+              <div class="m-chips"><span class="on" data-i="mAll"></span><span class="m-chip"></span><span class="m-chip short"></span></div>
+              <ul class="m-list">
+                <li><span class="m-img c1"></span><span class="m-lines"><span class="m-bar w80"></span><span class="m-bar w50 thin"></span><span class="m-stock" data-i="mStock"></span></span><span class="m-price"></span></li>
+                <li><span class="m-img c2"></span><span class="m-lines"><span class="m-bar w70"></span><span class="m-bar w40 thin"></span><span class="m-stock" data-i="mStock"></span></span><span class="m-price"></span></li>
+                <li><span class="m-img c3"></span><span class="m-lines"><span class="m-bar w60"></span><span class="m-bar w50 thin"></span><span class="m-stock" data-i="mStock"></span></span><span class="m-price"></span></li>
+                <li><span class="m-img c4"></span><span class="m-lines"><span class="m-bar w80"></span><span class="m-bar w30 thin"></span><span class="m-stock" data-i="mStock"></span></span><span class="m-price"></span></li>
+              </ul>
+              <div class="m-tabs">
+                <span class="on"><i>🛒</i><b data-i="tabCatalog"></b></span>
+                <span><i>💳</i><b data-i="tabDebt"></b></span>
+                <span><i>🧾</i><b data-i="tabPurchases"></b></span>
+                <span><i>📄</i><b data-i="tabStatement"></b></span>
+              </div>
+            </div>
+          </div>
+          <div class="float-card">
+            <p class="fc-title" data-i="tabDebt"></p>
+            <p class="fc-row"><span>UZS</span><span class="m-bar w60"></span></p>
+            <p class="fc-row"><span>USD</span><span class="m-bar w40"></span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="wrap">
+        <h2 data-i="featTitle"></h2>
+        <p class="sub" data-i="featSub"></p>
+        <div class="grid">
+          <article class="card"><span class="ico" aria-hidden="true">🖼️</span><h3 data-i="f1t"></h3><p data-i="f1d"></p></article>
+          <article class="card"><span class="ico" aria-hidden="true">🏷️</span><h3 data-i="f2t"></h3><p data-i="f2d"></p></article>
+          <article class="card"><span class="ico" aria-hidden="true">💳</span><h3 data-i="f3t"></h3><p data-i="f3d"></p></article>
+          <article class="card"><span class="ico" aria-hidden="true">🧾</span><h3 data-i="f4t"></h3><p data-i="f4d"></p></article>
+          <article class="card"><span class="ico" aria-hidden="true">📄</span><h3 data-i="f5t"></h3><p data-i="f5d"></p></article>
+          <article class="card soon"><span class="ico" aria-hidden="true">📦</span><h3><span data-i="f6t"></span> <span class="badge" data-i="soon"></span></h3><p data-i="f6d"></p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="start">
+      <div class="wrap">
+        <h2 data-i="howTitle"></h2>
+        <p class="sub" data-i="howSub"></p>
+        <ol class="steps">
+          <li><span class="num">1</span><h3 data-i="s1t"></h3><p data-i="s1d"></p></li>
+          <li><span class="num">2</span><h3 data-i="s2t"></h3><p data-i="s2d"></p></li>
+          <li><span class="num">3</span><h3 data-i="s3t"></h3><p data-i="s3d"></p></li>
+        </ol>
+        <p class="note js-nobot" data-i="noBot" hidden></p>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap narrow">
+        <h2 data-i="faqTitle"></h2>
+        <div class="faq">
+          <details><summary data-i="q1"></summary><p data-i="a1"></p></details>
+          <details><summary data-i="q2"></summary><p data-i="a2"></p></details>
+          <details><summary data-i="q3"></summary><p data-i="a3"></p></details>
+          <details><summary data-i="q4"></summary><p data-i="a4"></p></details>
+          <details><summary data-i="q5"></summary><p data-i="a5"></p></details>
+          <details><summary data-i="q6"></summary><p data-i="a6"></p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="final">
+          <h2 data-i="finalTitle"></h2>
+          <p data-i="finalSub"></p>
+          <a class="btn btn-light js-open" href="#start"><span data-i="ctaOpen"></span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <p class="brand small"><img src="favicon.svg" width="22" height="22" alt=""><span class="js-name">Mini App</span></p>
+      <p class="muted" data-i="footNote"></p>
+      <p class="muted">© <span class="js-year">2026</span> <span class="js-name">Mini App</span></p>
+    </div>
+  </footer>
+
+  <noscript><p class="noscript">Mini App — Telegram</p></noscript>
+  <script src="app.js"></script>
+</body>
+</html>
